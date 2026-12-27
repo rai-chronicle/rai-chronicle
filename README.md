@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=200&section=header&text=HOWDY!&fontSize=80&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00b4d8&height=200&section=header&text=HELLO!&fontSize=80&animation=fadeIn" width="100%" />
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Decoding+the+Web...;Learning+Cybersecurity;Exploring+Machine+Learning;Solving+One+Bug+at+a+Time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00B4D8&center=true&vCenter=true&width=500&lines=Decoding+the+Web...;Learning+Something;Exploring+Machine+Learning;Solving+One+Bug+at+a+Time" alt="Typing SVG" />
   </a>
 </div>
 
